@@ -1,0 +1,15 @@
+{
+  "module": {
+    "ticket_003": {
+      "source": "./modules/snow-ticket",
+      "short_description": "Ticket create with Json file",
+      "urgency": "1",
+      "impact": "3"
+    }
+  },
+  "output": {
+    "ticket_003_number": {
+      "value": "${module.ticket_003.ticket_number}"
+    }
+  }
+}
